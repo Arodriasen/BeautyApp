@@ -1,3 +1,11 @@
+# Código de terceros
+
+El proyecto se creó con la plantilla de Expo (`create-expo-app`). Lo que viene de esa plantilla sigue bajo su
+licencia MIT; el resto del proyecto, bajo la de [LICENSE.md](LICENSE.md).
+
+## Expo
+
+```
 The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
@@ -19,3 +27,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
