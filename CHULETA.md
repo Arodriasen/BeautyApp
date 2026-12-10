@@ -42,9 +42,9 @@ El script hace `expo prebuild`, reescribe `android\local.properties` (CMake 3.31
 
 Requisito ya preparado en este PC: rutas largas de Windows activadas (`LongPathsEnabled=1`) y CMake 3.31.6 en el SDK.
 
-## Google Play (prueba interna)
+## Google Play (prueba interna) — aparcado
 
-Paquete: `com.arodriasen.tocador` (definitivo: no se puede cambiar tras la primera subida).
+De momento se distribuye a mano (la cuenta de desarrollador cuesta 25 $). Si se retoma: decidir antes el paquete definitivo (ahora `com.arodriasen.beautyapp`; no se puede cambiar tras la primera subida). Ojo: cambiar el paquete o pasar de la firma de depuración a la clave de subida obliga a desinstalar la app del móvil y se pierden los datos.
 
 **Clave de subida (una sola vez):**
 

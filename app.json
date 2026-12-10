@@ -2,7 +2,7 @@
   "expo": {
     "name": "Tocador",
     "slug": "BeautyApp",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "beautyapp",
@@ -15,8 +15,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.arodriasen.tocador",
-      "versionCode": 4
+      "package": "com.arodriasen.beautyapp",
+      "versionCode": 5
     },
     "plugins": [
       "expo-router",
